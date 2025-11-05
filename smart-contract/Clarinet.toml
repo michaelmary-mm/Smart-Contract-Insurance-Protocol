@@ -1,0 +1,11 @@
+[project]
+name = "smart-contract"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.insurance-protocol]
+path = "contracts/insurance-protocol.clar"
+depends_on = []
